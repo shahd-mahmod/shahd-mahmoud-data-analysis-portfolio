@@ -1,0 +1,1125 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Shahd Mahmoud's portfolio featuring data analysis and frontend development projects.">
+  <meta name="theme-color" content="#fff5f7">
+
+  <meta property="og:type" content="website">
+
+  <meta property="og:title" content="Shahd Mahmoud | Data Analyst & Frontend Developer">
+
+  <meta property="og:description"
+    content="Explore Shahd Mahmoud's portfolio, data analysis projects and frontend development work.">
+
+  <meta property="og:image" content="https://YOUR-DOMAIN/portfolio-preview.jpg">
+
+  <meta property="og:url" content="https://YOUR-DOMAIN/">
+
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <title>Shahd Mahmoud | Data Analyst & Frontend Developer</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+    :root {
+      --pink: #d66b8d;
+      --hot: #bd4f75;
+      --pale: #fff5f7;
+      --paler: #fffafb;
+      --ink: #302832;
+      --muted: #82747d;
+      --line: #f0dce3;
+      --rose: #f9dce6;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 80px;
+    }
+
+    body {
+      margin: 0;
+      background: var(--pale);
+      color: var(--ink);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.65;
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 48px));
+      margin: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      background: #fff5f7ed;
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid #f3e2e7;
+    }
+
+    .nav {
+      height: 74px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      font: italic 700 24px "Playfair Display";
+      color: var(--pink);
+    }
+
+    .brand span {
+      font-family: serif;
+    }
+
+    .navlinks {
+      display: flex;
+      gap: 27px;
+    }
+
+    .navlinks a {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .navlinks a:hover {
+      color: var(--pink);
+    }
+
+    .connect,
+    .pink-btn {
+      background: var(--pink);
+      color: white;
+      border-radius: 30px;
+      padding: 11px 19px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .menu {
+      display: none;
+      border: 0;
+      background: none;
+      font-size: 23px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 550px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 35px;
+      padding-block: 55px;
+    }
+
+
+    .hello {
+      color: var(--pink);
+      font-size: 18px;
+      letter-spacing: 2px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .kicker {
+      color: var(--pink);
+      font-size: 10px;
+      letter-spacing: 1.6px;
+      font-weight: 700;
+    }
+
+    .hero h1,
+    .heading h2,
+    .what h2,
+    .skills h2,
+    .contact h2 {
+      font: 700 clamp(37px, 4.5vw, 57px)/1.12 "Playfair Display";
+      letter-spacing: -1px;
+      margin: 17px 0;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--pink);
+    }
+
+    .intro {
+      max-width: 460px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin: 25px 0 35px;
+      flex-wrap: wrap;
+    }
+
+    .pink-btn {
+      display: inline-block;
+    }
+
+    .line-btn {
+      border: 1px solid #e9a6bd;
+      border-radius: 30px;
+      padding: 10px 18px;
+      color: var(--hot);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .social-label {
+      font-size: 9px;
+      letter-spacing: 1.5px;
+      font-weight: 700;
+    }
+
+    .socials {
+      display: flex;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .socials a {
+      display: grid;
+      place-items: center;
+      width: 33px;
+      height: 33px;
+      border-radius: 50%;
+      background: var(--rose);
+      color: var(--hot);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    /* PROFILE IMAGE */
+
+    .hero-image {
+      width: 100%;
+      height: 440px;
+      position: relative;
+      background-color: #f9dce6;
+      background-image: url("./profile.png");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      border-radius: 25px;
+      border: 6px solid #fffafb;
+      box-shadow: 0 20px 45px #a84c6e22;
+    }
+
+    /* ABOUT */
+
+    .what {
+      display: grid;
+      grid-template-columns: 1.5fr repeat(4, 1fr);
+      gap: 20px;
+      padding: 30px;
+      background: #fffafb;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      box-shadow: 0 10px 30px #a84c6e0b;
+    }
+
+    .what-intro {
+      padding-right: 18px;
+      border-right: 1px solid var(--line);
+    }
+
+    .what-intro h2 {
+      font-size: 27px;
+      margin: 8px 0;
+    }
+
+    .what-intro p:last-child,
+    .what-item p {
+      font-size: 10px;
+      color: var(--muted);
+    }
+
+    .what-item {
+      padding: 12px 3px;
+    }
+
+    .what-item>span {
+      font-size: 26px;
+      color: var(--pink);
+    }
+
+    .what-item h3 {
+      font: 700 13px "Playfair Display";
+      margin: 8px 0 3px;
+    }
+
+    /* PROJECTS */
+
+    .section {
+      padding-block: 85px;
+    }
+
+    .heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 35px;
+      margin-bottom: 28px;
+    }
+
+    .heading h2 {
+      font-size: 42px;
+      margin: 8px 0;
+    }
+
+    .heading>p {
+      max-width: 330px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .filters {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .filters button {
+      border: 1px solid #edc8d5;
+      background: transparent;
+      color: var(--muted);
+      border-radius: 20px;
+      padding: 8px 14px;
+      font-size: 10px;
+      cursor: pointer;
+    }
+
+    .filters button.active,
+    .filters button:hover {
+      background: var(--pink);
+      color: white;
+      border-color: var(--pink);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .project {
+      background: #fffafb;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 8px 22px #a84c6e0a;
+    }
+
+    .project[hidden] {
+      display: none;
+    }
+
+    .cover {
+      height: 165px;
+      position: relative;
+      padding: 15px;
+      background: linear-gradient(130deg, #f6cbd9, #fff0f4);
+    }
+
+    .cover>span {
+      display: grid;
+      place-items: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--pink);
+      color: white;
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    .cover-two {
+      background: linear-gradient(130deg, #e9d9ed, #f9e9ef);
+    }
+
+    .cover-three {
+      background: linear-gradient(130deg, #f3d2df, #fcecf1);
+    }
+
+    .cover-art {
+      position: absolute;
+      bottom: 0;
+      right: 30px;
+      height: 110px;
+      display: flex;
+      align-items: end;
+      gap: 10px;
+    }
+
+    .cover-art i {
+      width: 25px;
+      height: 40%;
+      border-radius: 6px 6px 0 0;
+      background: #df7e9f;
+    }
+
+    .cover-art i:nth-child(2) {
+      height: 65%;
+    }
+
+    .cover-art i:nth-child(3) {
+      height: 52%;
+    }
+
+    .cover-art i:nth-child(4) {
+      height: 85%;
+    }
+
+    .cover-art i:nth-child(5) {
+      height: 100%;
+    }
+
+    .database-icon {
+      position: absolute;
+      right: 55px;
+      bottom: 10px;
+      font-size: 32px;
+      line-height: .7;
+      color: #a97a9a;
+    }
+
+    .chart-preview {
+      position: absolute;
+      right: 22px;
+      bottom: 20px;
+      display: flex;
+      align-items: end;
+      gap: 8px;
+    }
+
+    .chart-preview i {
+      width: 32px;
+      height: 40px;
+      border-radius: 5px;
+      background: #d97d9d;
+    }
+
+    .chart-preview i:nth-child(2) {
+      height: 70px;
+    }
+
+    .chart-preview i:nth-child(3) {
+      height: 55px;
+    }
+
+    .chart-preview i:nth-child(4) {
+      height: 90px;
+    }
+
+    .project-body {
+      padding: 19px;
+    }
+
+    .project-body small {
+      font-size: 8px;
+      letter-spacing: 1.4px;
+      color: var(--pink);
+      font-weight: 700;
+    }
+
+    .project-body h3 {
+      font: 700 18px "Playfair Display";
+      margin: 8px 0;
+    }
+
+    .project-body p {
+      min-height: 54px;
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    .pills {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .pills b {
+      font-size: 9px;
+      font-weight: 500;
+      color: #a46c84;
+      background: #fce9ef;
+      padding: 5px 8px;
+      border-radius: 5px;
+    }
+
+    .project-body>a {
+      display: inline-block;
+      margin-top: 16px;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--hot);
+    }
+
+    /* SKILLS */
+
+    .skills {
+      background: #f9e5eb;
+      padding: 65px 0;
+    }
+
+    .skills-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 45px;
+    }
+
+    .skills h2 {
+      font-size: 39px;
+    }
+
+    .skill-list {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .skill-list span {
+      background: #fffafb;
+      border: 1px solid #f0d3de;
+      padding: 11px 16px;
+      border-radius: 30px;
+      font-size: 11px;
+      color: #875b70;
+    }
+
+    /* CONTACT */
+
+    .contact {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      padding-block: 85px;
+    }
+
+    .contact h2 {
+      font-size: 43px;
+    }
+
+    .contact-copy>p:not(.kicker) {
+      font-size: 11px;
+      color: var(--muted);
+      max-width: 370px;
+    }
+
+    .contact-copy .pink-btn {
+      margin-top: 15px;
+    }
+
+    .contact-details {
+      background: #fffafb;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 25px;
+      display: grid;
+      gap: 7px;
+    }
+
+    .contact-details div {
+      display: grid;
+      gap: 3px;
+      margin-bottom: 12px;
+    }
+
+    .contact-details small {
+      font-size: 9px;
+      letter-spacing: 1.5px;
+      color: var(--pink);
+      font-weight: 700;
+    }
+
+    .contact-details a {
+      font-size: 12px;
+      overflow-wrap: anywhere;
+    }
+
+    .download {
+      border: 1px solid #e9a6bd;
+      border-radius: 25px;
+      padding: 10px 15px;
+      width: max-content;
+      color: var(--hot);
+      font-weight: 700;
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: #f8e7ed;
+      border-top: 1px solid var(--line);
+      padding: 23px 0;
+    }
+
+    .foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .foot p,
+    .foot small {
+      font-size: 9px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--pink);
+      outline-offset: 3px;
+    }
+
+    /* TABLET */
+
+    @media(max-width:850px) {
+      .what {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .what-intro {
+        border: 0;
+      }
+
+      .cards {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .hero {
+        gap: 10px;
+      }
+    }
+
+    /* MOBILE */
+
+    @media(max-width:600px) {
+      .wrap {
+        width: calc(100% - 34px);
+      }
+
+      .menu {
+        display: block;
+      }
+
+      .navlinks {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: var(--pale);
+        padding: 20px;
+        flex-direction: column;
+      }
+
+      .navlinks.open {
+        display: flex;
+      }
+
+      .connect {
+        display: none;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        padding-block: 45px;
+      }
+
+      .hero h1 {
+        font-size: 42px;
+      }
+
+      .hero-image {
+        height: 350px;
+      }
+
+      .what {
+        grid-template-columns: 1fr 1fr;
+        padding: 22px;
+      }
+
+      .what-intro {
+        grid-column: 1/-1;
+      }
+
+      .section {
+        padding-block: 65px;
+      }
+
+      .heading {
+        display: block;
+      }
+
+      .heading>p {
+        margin-top: 15px;
+      }
+
+      .heading h2 {
+        font-size: 36px;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .skills-inner,
+      .contact {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .skills h2,
+      .contact h2 {
+        font-size: 37px;
+      }
+
+      .foot {
+        flex-wrap: wrap;
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      * {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="header">
+    <nav class="nav wrap" aria-label="Main navigation">
+
+      <a class="brand" href="#home">Shahd<span>♡</span>SM Code</a>
+
+      <button class="menu" aria-expanded="false" aria-controls="navlinks" aria-label="Open menu">
+        ☰
+      </button>
+
+      <div class="navlinks" id="navlinks">
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#projects">WORK</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#contact">CONTACT</a>
+      </div>
+
+      <a class="connect" href="#contact">Let's connect</a>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero wrap" id="home">
+
+      <div class="hero-text">
+
+        <p class="hello">HI, I'M SHAHD MAHMOUD</p>
+
+        <h1>
+          Junior Data Analyst<br>
+          <em>& Frontend Developer</em>
+        </h1>
+
+        <p class="intro">
+          I'm a Business Information Systems graduate interested in data analysis
+          and frontend development. I enjoy working with data, building responsive
+          websites, and turning ideas into useful digital experiences.
+        </p>
+
+        <div class="buttons">
+          <a class="pink-btn" href="#projects">View my work</a>
+          <a class="line-btn" href="Shahd_Mahmoud_Junior_Data_Analyst_CV.pdf" download>Download CV</a>
+        </div>
+
+        <div class="socials">
+          <a href="https://github.com/shahd-mahmood" target="_blank" rel="noopener noreferrer"
+            aria-label="GitHub">GH</a>
+
+          <a href="https://www.linkedin.com/in/smshahd" target="_blank" rel="noopener noreferrer"
+            aria-label="LinkedIn">in</a>
+
+          <a href="mailto:shhdm3235@gmail.com" aria-label="Email">@</a>
+        </div>
+
+      </div>
+
+      <div class="hero-image" role="img" aria-label="Shahd Mahmoud profile photo"></div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+
+    <section class="what wrap" id="about">
+
+      <div class="what-intro">
+        <p class="kicker">A LITTLE ABOUT ME</p>
+
+        <p>
+          I'm a Business Information Systems graduate building practical skills
+          in data analysis and frontend development, combining creativity with
+          problem-solving.
+        </p>
+      </div>
+
+      <div class="what-item">
+        <span>⌘</span>
+        <h3>Design</h3>
+        <p>Create clean and user-friendly interfaces.</p>
+      </div>
+
+      <div class="what-item">
+        <span>▤</span>
+        <h3>Develop</h3>
+        <p>Build responsive websites with code.</p>
+      </div>
+
+      <div class="what-item">
+        <span>▥</span>
+        <h3>Analyze</h3>
+        <p>Explore data and discover useful patterns.</p>
+      </div>
+
+      <div class="what-item">
+        <span>♡</span>
+        <h3>Grow</h3>
+        <p>Keep learning and improving every day.</p>
+      </div>
+
+    </section>
+
+    <!-- PROJECTS SECTION -->
+
+    <section class="wrap section" id="projects">
+
+      <div class="heading">
+        <div>
+          <p class="kicker">MY PROJECTS</p>
+
+        </div>
+
+      </div>
+
+      <div class="filters">
+        <button class="active" data-filter="all" aria-pressed="true">All work</button>
+        <button data-filter="frontend" aria-pressed="false">Frontend</button>
+        <button data-filter="excel" aria-pressed="false">Excel</button>
+        <button data-filter="sql" aria-pressed="false">SQL / Access</button>
+        <button data-filter="powerbi" aria-pressed="false">Power BI</button>
+      </div>
+
+      <div class="cards">
+
+        <article class="project" data-tags="excel sql">
+          <div class="cover">
+            <span>01</span>
+            <div class="cover-art">
+              <i></i><i></i><i></i><i></i><i></i>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <small>DATA CLEANING</small>
+            <h3>Retail Sales Data Preparation</h3>
+            <p>
+              Review raw records, identify data quality issues and prepare
+              structured data for analysis.
+            </p>
+
+            <div class="pills">
+              <b>Excel</b><b>SQL</b><b>Access</b>
+            </div>
+
+            <a href="#contact">Explore project</a>
+          </div>
+        </article>
+
+        <article class="project" data-tags="sql">
+          <div class="cover cover-two">
+            <span>02</span>
+            <div class="database-icon">▤<br>▤<br>▤</div>
+          </div>
+
+          <div class="project-body">
+            <small>DATABASE DESIGN</small>
+            <h3>Retail Management Database</h3>
+            <p>
+              Design related tables and practice SQL queries
+              for retrieving and validating records.
+            </p>
+
+            <div class="pills">
+              <b>Access</b><b>SQL</b><b>Database</b>
+            </div>
+
+            <a href="#contact">Explore project</a>
+          </div>
+        </article>
+
+        <article class="project" data-tags="powerbi">
+          <div class="cover cover-three">
+            <span>03</span>
+            <div class="chart-preview">
+              <i></i><i></i><i></i><i></i>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <small>BUSINESS INTELLIGENCE</small>
+            <h3>Sales Analytics Dashboard</h3>
+            <p>
+              Present sales performance through an interactive dashboard
+              with useful comparisons and business insights.
+            </p>
+
+            <div class="pills">
+              <b>Power BI</b><b>DAX</b><b>Charts</b>
+            </div>
+
+            <a href="#contact">Explore project</a>
+          </div>
+        </article>
+
+        <article class="project" data-tags="frontend">
+          <div class="cover cover-two">
+            <span>04</span>
+            <div class="chart-preview">
+              <i></i><i></i><i></i><i></i>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <small>FRONTEND DEVELOPMENT</small>
+            <h3>Personal Portfolio Website</h3>
+            <p>
+              A responsive personal website built to present
+              projects, skills and contact information.
+            </p>
+
+            <div class="pills">
+              <b>HTML</b><b>CSS</b><b>JavaScript</b>
+            </div>
+
+            <a href="#contact">Explore project</a>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- SKILLS SECTION -->
+
+    <section class="skills" id="skills">
+
+      <div class="wrap skills-inner">
+
+        <div>
+          <p class="kicker">MY TOOLBOX</p>
+          <h2>Tools I'm learning<br>and growing with.</h2>
+        </div>
+
+        <div class="skill-list">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>Responsive Design</span>
+          <span>Excel</span>
+          <span>SQL</span>
+          <span>Power BI</span>
+          <span>Python</span>
+          <span>Microsoft Access</span>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+
+    <section class="wrap contact" id="contact">
+
+      <div class="contact-copy">
+
+        <p class="kicker">LET'S CONNECT</p>
+
+        <h2>Have an idea?<br>Let's build it.</h2>
+
+        <p>
+          I'm open to junior opportunities, learning experiences,
+          collaboration and conversations about data analysis
+          and frontend development.
+        </p>
+
+        <a class="pink-btn" href="mailto:shhdm3235@gmail.com">
+          Say hello
+        </a>
+
+      </div>
+
+      <div class="contact-details">
+
+        <div>
+          <small>EMAIL</small>
+          <a href="mailto:shhdm3235@gmail.com">shhdm3235@gmail.com</a>
+        </div>
+
+        <div>
+          <small>GITHUB</small>
+          <a href="https://github.com/shahd-mahmood" target="_blank" rel="noopener noreferrer">
+            github.com/shahd-mahmood
+          </a>
+        </div>
+
+        <div>
+          <small>LINKEDIN</small>
+          <a href="https://www.linkedin.com/in/smshahd" target="_blank" rel="noopener noreferrer">
+            linkedin.com/in/smshahd
+          </a>
+        </div>
+
+        <a class="download" href="Shahd_Mahmoud_Junior_Data_Analyst_CV.pdf" download>
+          Download my CV
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <div class="wrap foot">
+
+      <a class="brand" href="#home">shahd<span>♡</span>code</a>
+
+      <p>Made with curiosity and creativity.</p>
+
+      <small>© <span id="year"></span> Shahd Mahmoud</small>
+
+    </div>
+
+  </footer>
+
+  <!-- JAVASCRIPT -->
+
+  <script>
+    (() => {
+      "use strict";
+
+      const menu = document.querySelector(".menu");
+      const nav = document.querySelector("#navlinks");
+
+      if (menu && nav) {
+
+        menu.addEventListener("click", () => {
+
+          const open = menu.getAttribute("aria-expanded") === "true";
+
+          menu.setAttribute("aria-expanded", String(!open));
+
+          nav.classList.toggle("open", !open);
+
+        });
+
+        nav.addEventListener("click", event => {
+
+          if (event.target instanceof HTMLAnchorElement) {
+
+            nav.classList.remove("open");
+
+            menu.setAttribute("aria-expanded", "false");
+
+          }
+
+        });
+
+      }
+
+      const buttons = document.querySelectorAll("[data-filter]");
+      const cards = document.querySelectorAll(".project");
+
+      buttons.forEach(button => {
+
+        button.addEventListener("click", () => {
+
+          const filter = button.dataset.filter || "all";
+
+          buttons.forEach(currentButton => {
+
+            const active = currentButton === button;
+
+            currentButton.classList.toggle("active", active);
+
+            currentButton.setAttribute("aria-pressed", String(active));
+
+          });
+
+          cards.forEach(card => {
+
+            const tags = (card.dataset.tags || "").split(/\s+/);
+
+            card.hidden = filter !== "all" && !tags.includes(filter);
+
+          });
+
+        });
+
+      });
+
+      const year = document.querySelector("#year");
+
+      if (year) {
+        year.textContent = String(new Date().getFullYear());
+      }
+
+    })();
+  </script>
+
+</body>
+
+</html>
