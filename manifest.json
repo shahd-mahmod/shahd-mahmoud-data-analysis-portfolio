@@ -1,24 +1,18 @@
 
 {
-  "name": "| Shahd Portfolio",
-  "short_name": "Shahd",
-  "description": "Shahd Mahmoud - Data Analyst Portfolio",
-
+  "name": "Shahd Portfolio",
+  "short_name": "شهد",
+  "description": "Shahd Mahmoud Portfolio",
   "start_url": "./index.html",
   "scope": "./",
-
   "display": "standalone",
-  "orientation": "portrait",
-
-  "background_color": "#4A0D20",
-  "theme_color": "#4A0D20",
-
+  "background_color": "#ffffff",
+  "theme_color": "#722f43",
   "icons": [
     {
       "src": "./photoApp.png",
-      "sizes": "1024x1024",
-      "type": "image/png",
-      "purpose": "any"
+      "sizes": "192x192",
+      "type": "image/png"
     }
   ]
 }
